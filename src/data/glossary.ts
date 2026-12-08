@@ -151,6 +151,12 @@ export const IMAGERY_TREATMENT_TERMS: Glossary<typeof IMAGERY_TREATMENTS> = {
     definition:
       "A photo recolored using just two colors (often brand colors), mapping the darks to one and the lights to the other.",
   },
+  stickers: {
+    name: "Stickers",
+    aka: ["sticker graphics", "label stickers"],
+    definition:
+      "Small flat graphics with a white or colored border, like peel-off stickers, scattered at angles over an image (labels, icons, words). Adds a casual, collected-scrapbook feel.",
+  },
   cutout: {
     name: "Cutout",
     aka: ["silhouetted photo", "knockout"],
@@ -295,6 +301,12 @@ export const MOTION_TERMS: Glossary<typeof MOTION_TYPES> = {
     definition:
       "The animation's progress is tied to the scroll position: scroll down and it plays forward, scroll up and it rewinds, like scrubbing through a video. Different from a scroll-triggered reveal, which plays once on its own.",
   },
+  "scroll-color-change": {
+    name: "Scroll-triggered color change",
+    aka: ["background color shift", "section color transition"],
+    definition:
+      "The whole page background (and often the nav and text colors) changes to a new color as you scroll into a section, so each chapter of the page has its own mood without hard edges between them.",
+  },
   pinning: {
     name: "Pinning",
     aka: ["sticky scrolling", "scroll pinning"],
@@ -365,6 +377,12 @@ export const MOTION_TERMS: Glossary<typeof MOTION_TYPES> = {
     definition:
       "A row of tabs where choosing one fades the current content out and the new content in, in the same spot, instead of jumping to another page. Lets one small area show several versions of something.",
   },
+  "stack-spread": {
+    name: "Stack spread",
+    aka: ["deck spread", "card fan-out"],
+    definition:
+      "Cards arrive as a neat stack, like a deck, and then spread out into a row or grid. Makes a set of cards feel like one bundle being dealt out for you.",
+  },
   carousel: {
     name: "Carousel",
     aka: ["slider"],
@@ -388,6 +406,12 @@ export const MOTION_TERMS: Glossary<typeof MOTION_TYPES> = {
     aka: ["wind effect", "SVG displacement filter", "ripple distortion"],
     definition:
       "An animated noise pattern nudges an image's pixels back and forth, so a still picture ripples like leaves in a breeze or water. Usually made with an SVG filter (feTurbulence + feDisplacementMap), so no video is needed.",
+  },
+  "hover-play": {
+    name: "Hover to play",
+    aka: ["play on hover", "hover video"],
+    definition:
+      "A card shows a still frame until you point at it, then its short video or animation plays, and stops again when you move away. Keeps a busy page calm while rewarding curiosity.",
   },
   "hover-state": {
     name: "Hover state",
